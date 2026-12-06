@@ -18,6 +18,13 @@ description: Wentao Zhang's publications in LLM Agents, AI4Finance, and Reinforc
 <div class="pub-year-heading">2026</div>
 
 <div class="pub-card">
+  <div class="pub-title"><a href="https://arxiv.org/abs/2612.02332" target="_blank" rel="noopener noreferrer">Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games</a></div>
+  <div class="pub-authors">Weihao Tan, Zhiyuan Hu, Bairen Yi, Longtao Zheng, Yuze Ma, <strong>Wentao Zhang</strong>, Liyuan Tan, Rundong Wang, Huihui Li, Qi Xiong, Rui Huang, Hongnan Ma, Siyuan Li, Xinrun Wang, Bo An, Mengyue Yang, Yingtian Zou</div>
+  <div class="pub-venue">arXiv preprint arXiv:2612.02332</div>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2612.02332" target="_blank" rel="noopener noreferrer">Paper</a> <a href="{% post_url 2026-12-02-lumine2 %}">Blog</a> <a href="https://www.lumine2-ai.org/" target="_blank" rel="noopener noreferrer">Project Page</a> <a href="https://github.com/LumineResearch/Lumine2" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+</div>
+
+<div class="pub-card">
   <div class="pub-title"><a href="https://arxiv.org/abs/2506.12508" target="_blank">AgentOrchestra: Orchestrating Multi-Agent Intelligence with the Tool-Environment-Agent (TEA) Protocol</a></div>
   <div class="pub-authors"><strong>Wentao Zhang</strong>, Liang Zeng, Yuzhen Xiao, Yongcong Li, Ce Cui, Yilei Zhao, Rui Hu, Yang Liu, Yahui Zhou, Bo An</div>
   <div class="pub-venue"><span class="venue-badge">NeurIPS 2026 AgenticOS Workshop</span></div>
