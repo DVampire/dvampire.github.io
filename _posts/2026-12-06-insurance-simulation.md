@@ -11,9 +11,12 @@ What if you could watch an insurance market play out as a story — households g
 
 **Insurance Simulation** is a sandbox that does exactly that. Agent-controlled residents live their daily lives inside **The Sims 4**: they eat, sleep, work, buy coverage from an insurer, and face real in-game perils such as appliance breakdowns and house fires. Losses, claims, and payouts flow through a proper insurance lifecycle, while a live observer panel shows what each resident is doing — and why.
 
-<figure>
-  <img src="{{ '/assets/img/insurance-sim-observer.png' | relative_url }}" alt="The Sims 4 with the Insurance Simulation observer: a kitchen fire with the fire brigade on the left, and a sidebar showing the resident's needs, coverage, world events, and a think-act journal on the right." width="1760" height="800" loading="lazy">
-  <figcaption>A resident's kitchen catches fire while the observer panel tracks their coverage, needs, the world events, and a rolling think → act journal.</figcaption>
+<figure class="video-embed">
+  <video controls preload="metadata" playsinline poster="{{ '/assets/img/insurance-sim-poster.jpg' | relative_url }}" style="width:100%;max-width:960px;height:auto;display:block;margin:0 auto;border-radius:4px;">
+    <source src="{{ '/assets/video/insurance-sim.mp4' | relative_url }}" type="video/mp4">
+    Your browser does not support embedded video. <a href="{{ '/assets/video/insurance-sim.mp4' | relative_url }}">Download the clip</a>.
+  </video>
+  <figcaption>A full run: the resident lives in The Sims 4 (left) while the observer tracks coverage, needs, world events, and a scrolling think → act journal (right) — through a kitchen fire and the resulting claim.</figcaption>
 </figure>
 
 ## Real game, real perils, real claims
