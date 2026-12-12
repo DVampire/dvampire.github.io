@@ -17,6 +17,8 @@ description: Wentao Zhang's publications in LLM Agents, AI4Finance, and Reinforc
 
 <div class="pub-year-heading">2026</div>
 
+{% include components/case-publication.html %}
+
 <div class="pub-card">
   <div class="pub-title"><a href="https://arxiv.org/abs/2612.02332" target="_blank" rel="noopener noreferrer">Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games</a></div>
   <div class="pub-authors">Weihao Tan, Zhiyuan Hu, Bairen Yi, Longtao Zheng, Yuze Ma, <strong>Wentao Zhang</strong>, Liyuan Tan, Rundong Wang, Huihui Li, Qi Xiong, Rui Huang, Hongnan Ma, Siyuan Li, Xinrun Wang, Bo An, Mengyue Yang, Yingtian Zou</div>

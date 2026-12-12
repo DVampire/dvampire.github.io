@@ -63,6 +63,11 @@ description: >
   <h2>News</h2>
   <div class="timeline">
     <div class="timeline-item news-released">
+      <div class="timeline-date news-date-released">Dec 12, 2026</div>
+      <div class="timeline-title">New blog post on <a href="{% post_url 2026-12-12-case %}">CASE</a> · <a href="https://arxiv.org/pdf/2612.06757" target="_blank" rel="noopener noreferrer">Paper</a> · <a href="https://elainezhao92.github.io/CASE/" target="_blank" rel="noopener noreferrer">Project Page</a></div>
+      <div class="timeline-sub">What should a model practice when every attempt fails? CASE turns recurring errors into new exercises and selects problems the model can already solve some of the time.</div>
+    </div>
+    <div class="timeline-item news-released">
       <div class="timeline-date news-date-released">Dec 6, 2026</div>
       <div class="timeline-title"><a href="{% post_url 2026-12-06-insurance-simulation %}">Insurance Simulation</a> released</div>
       <div class="timeline-sub">Agent-controlled residents live an insurance market inside The Sims 4 — buying coverage, facing in-game perils, and filing claims, with a live observer.</div>
@@ -165,6 +170,8 @@ description: >
 
 <div class="reveal reveal-delay-4">
   <h2>Selected Publications</h2>
+
+  {% include components/case-publication.html %}
 
   <div class="pub-card">
     <div class="pub-title">
