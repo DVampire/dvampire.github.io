@@ -2,11 +2,11 @@
 layout: default
 title: Research
 permalink: /research/
-description: Wentao Zhang's research on LLM Agents, Self-Evolving Agents, and Financial AI.
+description: Wentao Zhang's research on game agents, self-evolving LLM agents, and AI for finance.
 ---
 
 <div class="reveal reveal-delay-1">
-My research sits at the intersection of <strong>LLM-powered autonomous agents</strong> and <strong>Financial AI (AI4Finance)</strong>. A central theme is <strong>agent self-evolution</strong> — building systems that continuously improve themselves through closed-loop experience, resource versioning, and protocol-level self-modification.
+I study how <strong>LLM-powered autonomous agents</strong> learn from experience in games and finance. A central theme is <strong>agent self-evolution</strong> — how agents can use feedback to revise their own tools, prompts and strategies.
 </div>
 
 ---
@@ -15,6 +15,7 @@ My research sits at the intersection of <strong>LLM-powered autonomous agents</s
 
 <div class="reveal reveal-delay-2">
 <ul>
+  <li><strong>Game Agents</strong> — Learning from interaction, remembering goals across hours of play, and adapting to games unseen during training</li>
   <li><strong>Self-Evolving Agents</strong> — Protocols and architectures enabling agents to evolve their own prompts, tools, memory, and sub-agents autonomously</li>
   <li><strong>LLM Agents &amp; Multi-Agent Orchestration</strong> — Hierarchical frameworks, tool use, long-horizon planning, and standardized agent communication protocols</li>
   <li><strong>General Computer Control</strong> — Foundation agents that operate arbitrary software using only pixels and natural language</li>
@@ -26,6 +27,21 @@ My research sits at the intersection of <strong>LLM-powered autonomous agents</s
 ---
 
 ## Featured Projects
+
+<div class="project-card featured reveal reveal-delay-3">
+  <span class="feature-badge badge-blue">Featured · Game Agents</span>
+  <h3>Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games</h3>
+  <p>Lumine 2 watches the screen and controls the keyboard and mouse in real time. It completed the main story of <em>Cyberpunk 2077</em> in <strong>23.7 hours</strong> and <em>Marvel’s Spider-Man 2</em> in <strong>about 23 hours</strong>. It also finished <em>Phantom Liberty</em>, an expansion it had never seen during training.</p>
+  <p>To keep track of a quest while reacting to events on screen, Lumine 2 combines the last 24 seconds of play with memories spanning several minutes. The agent and game run together on a single RTX 5090. We released the model, code and training data.</p>
+  <div class="project-links">
+    <a href="https://www.lumine2-ai.org/">Watch gameplay</a>
+    <a href="https://arxiv.org/abs/2612.02332">Paper</a>
+    <a href="{% post_url 2026-12-02-lumine2 %}">Blog</a>
+    <a href="https://github.com/LumineResearch/Lumine2">GitHub</a>
+    <a href="https://huggingface.co/LumineResearch/Lumine2">Model</a>
+    <a href="https://huggingface.co/datasets/LumineResearch/Lumine2-data">Dataset</a>
+  </div>
+</div>
 
 <div class="project-card featured reveal reveal-delay-3">
   <span class="feature-badge badge-teal">Featured · Financial AI · Self-Evolution</span>
@@ -71,7 +87,7 @@ My research sits at the intersection of <strong>LLM-powered autonomous agents</s
 </div>
 
 <div class="project-card featured reveal reveal-delay-3">
-  <span class="feature-badge badge-blue">Featured · ICML 2025</span>
+  <span class="feature-badge badge-blue">Game Agents · ICML 2025</span>
   <h3>Cradle: Empowering Foundation Agents towards General Computer Control</h3>
   <p>How do you build an agent that can use <em>any</em> computer software — without task-specific APIs or hand-coded integrations?</p>
   <p>Cradle's answer: treat the screen as the universal interface. Agents receive screenshots as input and produce keyboard and mouse actions as output — exactly how humans interact with computers. This unlocks operation across arbitrary software: games (Red Dead Redemption 2, Stardew Valley, Cities: Skylines), browsers, email clients, and creative tools — all with the same agent.</p>
@@ -170,6 +186,7 @@ My research sits at the intersection of <strong>LLM-powered autonomous agents</s
 </div>
 
 <div class="project-card reveal reveal-delay-5">
+  <span class="feature-badge badge-blue">Game Agents · ICLR 2024</span>
   <h3>TWOSOME: True Knowledge Comes from Practice: Aligning LLMs with Embodied Environments via Reinforcement Learning</h3>
   <p>Aligns LLMs with interactive environments through reinforcement learning, enabling agents to acquire genuine knowledge through embodied practice rather than passive pretraining.</p>
   <div class="project-links">

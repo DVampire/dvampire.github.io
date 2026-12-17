@@ -4,8 +4,9 @@ baseurl:               ""
 
 lang:                  en
 title:                 Wentao Zhang
-tagline:               LLM Agents · AI4Finance · Self-Evolving Systems
-description:           Wentao Zhang's personal homepage.
+tagline:               LLM Agents · Game Agents · AI4Finance · Self-Evolving Systems
+description:           Wentao Zhang's research on LLM agents, game agents, and AI for finance.
+keywords:              [LLM Agents, Game Agents, AI4Finance, Self-Evolving Agents, Multi-Agent Systems, Reinforcement Learning]
 copyright:             © 2026. Wentao Zhang. All rights reserved.
 
 logo:                  /assets/img/profile.png

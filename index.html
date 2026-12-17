@@ -2,7 +2,7 @@
 layout: home
 title: Home
 description: >
-  Wentao Zhang is a Research Scientist at Nanyang Technological University working on LLM agents and financial AI.
+  Wentao Zhang is a Research Scientist at Nanyang Technological University working on LLM agents, game agents, and AI for finance.
 ---
 
 <div class="home-hero reveal reveal-delay-1">
@@ -16,6 +16,14 @@ description: >
     <strong>Financial AI (AI4Finance)</strong> — with a central theme of
     <strong>agent self-evolution</strong>: building systems that continuously improve themselves
     through closed-loop experience and protocol-level self-modification.
+  </p>
+
+  <p>
+    I’m especially passionate about <strong>game agents</strong>. In our work on
+    <a href="{% post_url 2026-12-02-lumine2 %}"><strong>Lumine 2</strong></a>,
+    we built an agent that plays in real time using only the screen, keyboard and mouse. It finished the main story of
+    <em>Cyberpunk 2077</em> in 23.7 hours and completed the <em>Phantom Liberty</em> expansion,
+    which it had never seen during training.
   </p>
 
   <nav class="profile-links" aria-label="Profile links">
@@ -47,6 +55,35 @@ description: >
 <p class="scholar-meta reveal reveal-delay-2">
   Google Scholar metrics · Updated {{ site.data.scholar_stats.last_updated | date: "%b %-d, %Y" }}
 </p>
+
+<hr style="margin:2rem 0;">
+
+<section class="reveal reveal-delay-2" aria-labelledby="research-highlights">
+  <h2 id="research-highlights">Research Highlights</h2>
+  <ul class="news-list">
+    <li>
+      <strong>Game Agents</strong> —
+      <a href="https://www.lumine2-ai.org/">Lumine 2</a> ·
+      <a href="https://baai-agents.github.io/Cradle/">Cradle</a> ·
+      <a href="https://arxiv.org/abs/2401.14151">TWOSOME</a>
+    </li>
+    <li>
+      <strong>LLM Agents</strong> —
+      <a href="{% post_url 2025-06-14-agentorchestra %}">AgentOrchestra</a> ·
+      <a href="{% post_url 2026-04-16-autogenesis %}">Autogenesis</a> ·
+      <a href="https://dvampire.github.io/AgentEvolver/">AgentEvolver</a>
+    </li>
+    <li>
+      <strong>AI for Finance</strong> —
+      <a href="https://arxiv.org/abs/2402.18485">FinAgent</a> ·
+      <a href="https://dvampire.github.io/FinWorld/">FinWorld</a> ·
+      <a href="https://finbrain-lab-hkustgz.github.io/AlphaForgeBench/">AlphaForgeBench</a> ·
+      <a href="https://arxiv.org/abs/2311.10801">EarnMore</a> ·
+      <a href="{% post_url 2023-09-01-trademaster %}">TradeMaster</a> ·
+      <a href="{% post_url 2026-10-27-filingloop %}">FilingLoop</a>
+    </li>
+  </ul>
+</section>
 
 <hr style="margin:2rem 0;">
 
