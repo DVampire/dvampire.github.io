@@ -15,6 +15,10 @@ description: Wentao Zhang's publications in LLM Agents, AI4Finance, and Reinforc
 
 <div class="reveal reveal-delay-2">
 
+<div class="pub-year-heading">2027</div>
+
+{% include components/core-publication.html %}
+
 <div class="pub-year-heading">2026</div>
 
 {% include components/case-publication.html %}

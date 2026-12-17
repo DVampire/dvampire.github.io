@@ -53,6 +53,11 @@ description: >
 <div class="reveal reveal-delay-3">
   <h2>News</h2>
   <div class="timeline">
+    <div class="timeline-item news-accepted">
+      <div class="timeline-date news-date-accepted">Dec 16, 2026</div>
+      <div class="timeline-title"><a href="#core">CORE</a> accepted at <strong>ICLR 2027</strong></div>
+      <div class="timeline-sub">CORE combines adaptive conformal regression with reinforcement learning to adjust prediction intervals as time series change.</div>
+    </div>
     <div class="timeline-item news-released">
       <div class="timeline-date news-date-released">Dec 12, 2026</div>
       <div class="timeline-title">New blog post on <a href="{% post_url 2026-12-12-case %}">CASE</a> · <a href="https://arxiv.org/pdf/2612.06757" target="_blank" rel="noopener noreferrer">Paper</a> · <a href="https://elainezhao92.github.io/CASE/" target="_blank" rel="noopener noreferrer">Project Page</a></div>
@@ -161,6 +166,8 @@ description: >
 
 <div class="reveal reveal-delay-4">
   <h2>Selected Publications</h2>
+
+  {% include components/core-publication.html %}
 
   {% include components/case-publication.html %}
 
